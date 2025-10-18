@@ -1,0 +1,64 @@
+Faculty Lounge
+Purified Water
+61
+-----
+
+Faculty Lounge
+Sink Water
+271
+-----
+
+English
+Sink Water
+262
+-----
+
+Band/Choir
+Elkay EZH2O
+254
+-----
+
+Cafeteria East
+Elkay EZH2O
+186
+-----
+
+Cafeteria North
+Elkay EZH2O
+215
+-----
+
+English
+Elkay EZH2O
+228
+-----
+
+Fitness Center
+Elkay EZH2O
+170
+-----
+
+Main Gym (O’Leary Office)
+Elkay EZH2O
+192
+-----
+
+Main Gym near Bathrooms
+Elkay EZH2O
+170
+-----
+
+Math/Business
+Elkay EZH2O
+171
+-----
+
+Social Studies
+Elkay EZH2O
+194
+-----
+
+Spanish
+Elkay EZH2O
+189
+-----
